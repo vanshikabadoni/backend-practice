@@ -1,0 +1,32 @@
+body{
+    background-color: bisque;
+}
+h1{
+    color:maroon;
+}
+.user{
+    color:black;
+    text-align: center;
+    font-style:italic;
+}
+.post{
+    background-color: pink;
+    width:80%;
+    height:80%;
+    border-radius: 10px;
+}
+.border{
+    width:500px;
+    border-radius: 10px;
+    background-color: darkred;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 10px ;
+    padding: 5px;
+    
+}
+
+.content{
+    text-align: center;
+}

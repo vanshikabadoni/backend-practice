@@ -1,0 +1,16 @@
+body{
+    background-color: bisque;
+    margin-left:20px;
+}
+.chat{
+    background-color: azure;
+    padding:20px;
+    border-radius: 16px;
+    display:inline-block;
+    margin:5px;
+}
+.msg{
+    background-color: aqua;
+    padding:5px 15px;
+    border-radius: 16px;
+}

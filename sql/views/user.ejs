@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>all users</title>
+</head>
+<body>
+    <h2> THE USERS ARE:</h2>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>USERNAME</th>
+            <th>EMAIL</th>
+        </tr>
+
+        <% for (user of result){ %>
+        <tr>
+         <th><%= user.id %></th>
+        <th><%= user.username %></th>
+        <th><%= user.email %></th>
+        <td>
+        <form action="/user/<%=user.id%>/edit"><button>EDITT</button></form>   </td>
+        <td><form method="GET" action="/user/<%= user.id%>">
+            <button>DELETE</button></form></td>
+        
+        </tr>
+
+        <%}%>
+
+    </table>
+    
+</body>
+</html>
+
